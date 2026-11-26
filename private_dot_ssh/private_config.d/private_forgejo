@@ -1,0 +1,6 @@
+# Forgejo's web UI sits behind Caddy (10.2.30.100), which only proxies HTTP(S).
+# Send SSH straight to the Forgejo LXC so git@forgejo.icebergsimpson.com URLs
+# copied from the UI work as-is.
+Host forgejo.icebergsimpson.com
+    HostName 10.2.30.120
+    User git
