@@ -5,9 +5,9 @@ bat = "latest"
 fd = "latest"
 fzf = "latest"
 ripgrep = "latest"
-terraform = "1.17.1"
+opentofu = "1.13.10"
 uv = "latest"
-ansible = { version = "latest", python = "3.13", with = ["proxmoxer", "requests", "jmespath"] }
+ansible = { version = "latest", python = "3.13", with = ["proxmoxer", "requests", "jmespath", "passlib"] }
 "pypi:ansible-lint" = "latest"
 
 # Language runtimes, when you need them:

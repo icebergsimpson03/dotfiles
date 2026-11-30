@@ -3,7 +3,7 @@
 # desktop app unlocks it with Windows Hello, like Touch ID on the Mac.
 #
 # Everything except `op run` is passed straight to op.exe. `op run` can't be: op.exe
-# would start the child as a Windows process, and terraform/ansible here are Linux
+# would start the child as a Windows process, and tofu/ansible here are Linux
 # binaries. So `op run` is done in Linux: resolve each op:// reference with
 # `op.exe read`, export it, then exec the command. Unlike real `op run`, output is
 # not masked.
